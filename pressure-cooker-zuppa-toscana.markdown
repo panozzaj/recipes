@@ -6,7 +6,7 @@ Olive Garden-style Italian sausage and potato soup.
 
 ## Ingredients
 
-- 1 lb hot Italian sausage, casings removed
+- 1 lb Italian sausage (regular, not hot), casings removed
 - 4 slices bacon, chopped
 - 1 large onion, chopped
 - 3 cloves garlic, minced
