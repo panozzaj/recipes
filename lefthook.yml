@@ -8,5 +8,5 @@ pre-commit:
   jobs:
     - name: prettier
       glob: "*.{markdown,md,yml,yaml,json}"
-      run: source ~/.nvm/nvm.sh && nvm use 20 && npx prettier --write {staged_files}
+      run: npx prettier --write {staged_files}
       stage_fixed: true
